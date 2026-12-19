@@ -9,7 +9,7 @@
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "playwright-core": "^1.66.0"
   },
   "description": "A free production readiness checklist for architects, with an agent-assisted review mode for Claude Code.",
